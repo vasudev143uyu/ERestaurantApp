@@ -46,7 +46,12 @@ jobs:
               --target-org ERestaurantDev \
               --wait 30
 
+
 workflows:
   salesforce-pipeline:
     jobs:
-      - salesforce-ci
+      - salesforce-ci:
+          filters:
+            branches:
+              only:
+                - main
