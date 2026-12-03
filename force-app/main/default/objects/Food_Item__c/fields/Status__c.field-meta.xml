@@ -3,10 +3,13 @@
     <fullName>Status__c</fullName>
     <description>Whether the food item is available on the menu.</description>
     <label>Status</label>
-    <picklist>
-        <picklistValues><fullName>Enabled</fullName><default>true</default></picklistValues>
-        <picklistValues><fullName>Disabled</fullName><default>false</default></picklistValues>
-        <sorted>false</sorted>
-    </picklist>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value><fullName>Enabled</fullName><default>true</default><label>Enabled</label></value>
+            <value><fullName>Disabled</fullName><default>false</default><label>Disabled</label></value>
+        </valueSetDefinition>
+    </valueSet>
     <type>Picklist</type>
 </CustomField>

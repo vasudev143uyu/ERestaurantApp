@@ -2,11 +2,14 @@
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Spice_Level__c</fullName>
     <label>Spicy</label>
-    <picklist>
-        <picklistValues><fullName>Mild</fullName><default>true</default></picklistValues>
-        <picklistValues><fullName>Medium</fullName><default>false</default></picklistValues>
-        <picklistValues><fullName>Hot</fullName><default>false</default></picklistValues>
-        <sorted>false</sorted>
-    </picklist>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value><fullName>Mild</fullName><default>true</default><label>Mild</label></value>
+            <value><fullName>Medium</fullName><default>false</default><label>Medium</label></value>
+            <value><fullName>Hot</fullName><default>false</default><label>Hot</label></value>
+        </valueSetDefinition>
+    </valueSet>
     <type>Picklist</type>
 </CustomField>
