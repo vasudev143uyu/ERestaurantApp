@@ -2,15 +2,8 @@
 <PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
     <description>Manager access for restaurant categories and food items.</description>
     <fieldPermissions><editable>true</editable><field>Category_Level_2__c.CategoryFirstLevel__c</field><readable>true</readable></fieldPermissions>
-    <fieldPermissions><editable>true</editable><field>Customer_Address__c.Address_Line_1__c</field><readable>true</readable></fieldPermissions>
     <fieldPermissions><editable>true</editable><field>Customer_Address__c.Address_Line_2__c</field><readable>true</readable></fieldPermissions>
-    <fieldPermissions><editable>true</editable><field>Customer_Address__c.Address_Type__c</field><readable>true</readable></fieldPermissions>
-    <fieldPermissions><editable>true</editable><field>Customer_Address__c.City__c</field><readable>true</readable></fieldPermissions>
-    <fieldPermissions><editable>true</editable><field>Customer_Address__c.Contact__c</field><readable>true</readable></fieldPermissions>
-    <fieldPermissions><editable>true</editable><field>Customer_Address__c.Country__c</field><readable>true</readable></fieldPermissions>
     <fieldPermissions><editable>true</editable><field>Customer_Address__c.Default_Address__c</field><readable>true</readable></fieldPermissions>
-    <fieldPermissions><editable>true</editable><field>Customer_Address__c.Postal_Code__c</field><readable>true</readable></fieldPermissions>
-    <fieldPermissions><editable>true</editable><field>Customer_Address__c.State__c</field><readable>true</readable></fieldPermissions>
     <fieldPermissions><editable>true</editable><field>Food_Item__c.Calories__c</field><readable>true</readable></fieldPermissions>
     <fieldPermissions><editable>true</editable><field>Food_Item__c.Category__c</field><readable>true</readable></fieldPermissions>
     <fieldPermissions><editable>true</editable><field>Food_Item__c.CategoryChildLevel__c</field><readable>true</readable></fieldPermissions>
